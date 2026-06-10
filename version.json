@@ -1,0 +1,5 @@
+{
+  "version": "2.0.0",
+  "date": "2026-06-10",
+  "changelog": "Wersja inicjalna z auto-updaterem, wykresem świecowym, alertami dźwiękowymi, historią CSV i zleceniami XTB."
+}
