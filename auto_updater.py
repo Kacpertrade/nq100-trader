@@ -16,7 +16,7 @@ from datetime import datetime
 # ══════════════════════════════════════════════════════════════════════════════
 #  KONFIGURACJA — zmień na swoje dane GitHub po założeniu konta
 # ══════════════════════════════════════════════════════════════════════════════
-GITHUB_USER = "TWOJ_LOGIN_GITHUB"       # np. "jankowalski"
+GITHUB_USER = "Kacpertrade"       # np. "jankowalski"
 GITHUB_REPO = "nq100-trader"            # nazwa repozytorium
 GITHUB_BRANCH = "main"                  # gałąź (domyślnie main)
 # ══════════════════════════════════════════════════════════════════════════════
